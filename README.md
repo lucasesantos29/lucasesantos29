@@ -54,14 +54,6 @@ Projeto acadêmico de desenvolvimento de um website para uma empresa externa.
 
 🔗 [Link do site](https://cesarmegas.github.io/curricularizacao-berto/)
 
-### Jogo de Palavras
-
-Projeto acadêmico desenvolvido para a disciplina de Sociedade, Tecnologia e Inovação, inspirado no jogo Termo.
-
-- HTML5
-- CSS3
-- JavaScript
-- Desenvolvimento de experiência interativa
 
 ## Formação
 
